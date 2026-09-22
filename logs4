@@ -1,0 +1,19 @@
+[PERF] walkTree: 0.107177734375 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1040 [PERF] walkAppState: 0.3779296875 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1041 [PERF] replaceAction total: 0.98486328125 ms
+@puckeditor_core.js?v=6efda48f:13475 [PERF] dispatch: 101.391845703125 ms
+@puckeditor_core.js?v=6efda48f:13476 [PERF] createOnChange total: 101.74609375 ms
+chunk-N63XCNVK.js?v=6efda48f:18675 [Violation] 'setTimeout' handler took 210ms
+chunk-N63XCNVK.js?v=6efda48f:377 [Violation] 'message' handler took 251ms
+chunk-3DTZ3XYR.js?v=6efda48f:1003 [PERF] walkTree: 0.013916015625 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1040 [PERF] walkAppState: 0.282958984375 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1041 [PERF] replaceAction total: 0.7509765625 ms
+@puckeditor_core.js?v=6efda48f:13475 [PERF] dispatch: 107.773193359375 ms
+@puckeditor_core.js?v=6efda48f:13476 [PERF] createOnChange total: 108.095947265625 ms
+chunk-N63XCNVK.js?v=6efda48f:18675 [Violation] 'setTimeout' handler took 208ms
+chunk-N63XCNVK.js?v=6efda48f:377 [Violation] 'message' handler took 224ms
+chunk-3DTZ3XYR.js?v=6efda48f:1003 [PERF] walkTree: 0.01416015625 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1040 [PERF] walkAppState: 0.31298828125 ms
+chunk-3DTZ3XYR.js?v=6efda48f:1041 [PERF] replaceAction total: 0.861083984375 ms
+@puckeditor_core.js?v=6efda48f:13475 [PERF] dispatch: 115.193115234375 ms
+@puckeditor_core.js?v=6efda48f:13476 [PERF] createOnChange total: 115.47607421875 ms
